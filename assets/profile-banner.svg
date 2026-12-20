@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="title desc">
+  <title id="title">Bashar Sufyan</title>
+  <desc id="desc">Information Technology Student, Software Developer, and Data Analysis Enthusiast</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f" />
+      <stop offset="0.58" stop-color="#10233a" />
+      <stop offset="1" stop-color="#0a1727" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" />
+      <stop offset="1" stop-color="#2dd4bf" />
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#93c5fd" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14" />
+    </filter>
+  </defs>
+  <rect width="1280" height="300" rx="24" fill="url(#bg)" />
+  <rect width="1280" height="300" rx="24" fill="url(#grid)" />
+  <circle cx="1080" cy="80" r="85" fill="#0ea5e9" fill-opacity="0.12" filter="url(#glow)" />
+  <circle cx="1110" cy="190" r="70" fill="#14b8a6" fill-opacity="0.13" filter="url(#glow)" />
+  <g fill="none" stroke="url(#accent)" stroke-opacity="0.42" stroke-width="2">
+    <path d="M930 72h88l42 42h118" />
+    <path d="M900 192h110l48-48h118" />
+    <path d="M1008 72v120" />
+    <path d="M1160 114v30" />
+  </g>
+  <g fill="#7dd3fc">
+    <circle cx="930" cy="72" r="5" /><circle cx="1018" cy="72" r="5" />
+    <circle cx="1060" cy="114" r="5" /><circle cx="1178" cy="114" r="5" />
+    <circle cx="900" cy="192" r="5" /><circle cx="1010" cy="192" r="5" />
+    <circle cx="1058" cy="144" r="5" /><circle cx="1176" cy="144" r="5" />
+  </g>
+  <rect x="76" y="66" width="6" height="168" rx="3" fill="url(#accent)" />
+  <text x="112" y="130" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="700" letter-spacing="1">BASHAR SUFYAN</text>
+  <text x="114" y="173" fill="#bae6fd" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="2">INFORMATION TECHNOLOGY · SOFTWARE · DATA</text>
+  <text x="114" y="211" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="17">Learning, building, and exploring practical digital solutions</text>
+  <rect x="114" y="235" width="174" height="4" rx="2" fill="url(#accent)" />
+</svg>
